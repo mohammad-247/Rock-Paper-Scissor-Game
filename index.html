@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROCK-PAPER-SCISSOR GAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="heading">ROCK-PAPER-SCISSOR</h1>
+    <div id="box">
+        <div id="choice">
+            <img id="user-choice-img">
+            <span id="result-sign"></span>
+            <img id="computer-choice-img">
+        </div>
+        <div id="user-vs-comp_pfp">
+            <div id="user">
+                <h1 id="user_heading">USER</h1>
+                <img src="./images of rock paper scissor/user_pfp.png" id="user_pic">
+                <div class="score" id="user-score">
+                    <h3>Score</h3>
+                    <div class="score-count" id="user-score-count">0</div>
+                </div>
+            </div>
+            <div id="computer">
+                <h1 id="computer_heading">COMPUTER</h1>
+                <img src="./images of rock paper scissor/comp_pfp.png" id="computer_pic">
+                <div class="score" id="comp-score">
+                    <h3>Score</h3>
+                    <div class="score-count" id="comp-score-count">0</div>
+                </div>
+            </div>
+        </div>
+        <div id="options">
+            <button id="rock">
+                <img src="./images of rock paper scissor/rock.png" alt="rock">
+                <p>Press R</p>
+            </button>
+            <button id="paper">
+                <img src="./images of rock paper scissor/paper.png" alt="paper">
+                <p>Press P</p>
+            </button>
+            <button id="scissor">
+                <img src="./images of rock paper scissor/scissor.png" alt="scissor">
+                <p>Press S</p>
+            </button>
+        </div>
+        <div id="result">
+            <h2 id="result-text"></h2>
+        </div>
+    </div>
+    <script src="logic.js"></script>
+</body>
+
+</html>
