@@ -22,6 +22,7 @@ function updateImage(userChoice, compChoice) {
     computerChoiceImg.style.display = "block";
 }
 
+
 function determineWinner(userChoice, compChoice) {
     if (userChoice === compChoice) {
         resultText.textContent = "Its a Tie";

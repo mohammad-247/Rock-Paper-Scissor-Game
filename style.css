@@ -21,23 +21,23 @@ body {
 }
 
 #box {
-    height: 70%;
-    width: 70%;
-    background-color: #F8FAFC;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    height: auto; 
+    width: 90%; 
+    max-width: 800px; 
     display: flex;
-    justify-content: center;
+    flex-direction: column; 
     align-items: center;
-    border-radius: 10px;
-    overflow: hidden;
-    position: relative;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
 }
 
 #user-vs-comp_pfp {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    justify-content: space-around;
+    align-items: center;
     width: 100%;
+    flex-wrap: wrap; 
     padding: 10px;
 }
 
@@ -100,12 +100,11 @@ body {
 }
 
 #options {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     display: flex;
-    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
 }
 
 #options button {
@@ -149,14 +148,11 @@ button:hover {
 }
 
 #result {
-    height: 100px;
-    width: 750px;
-    position: absolute;
-    bottom: 60px;
-    border-radius: 10px;
-    border: none;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    padding-top: 7px;
+    width: 90%;
+    max-width: 750px;
+    height: auto;
+    text-align: center;
+    padding: 15px;
 }
 
 #result-text {
@@ -172,13 +168,9 @@ button:hover {
     justify-content: center;
     align-items: center;
     gap: 20px;
-    height: 140px;
-    width: 600px;
-    position: absolute;
-    top: 50px;
-    border-radius: 10px;
-    border: none;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    height: auto;
+    width: 100%;
+    padding: 10px;
 }
 
 #choice img {
