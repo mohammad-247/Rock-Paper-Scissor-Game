@@ -5,182 +5,409 @@
 }
 
 body {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
-    gap: 20px;
+    align-items: center;
+    justify-content: center;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #1E1E2E;
+    background: linear-gradient(135deg, #151525, #24243e);
+    color: white;
+    padding: 12px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 12px;
 }
 
 #heading {
-    font-size: 42px;
+    font-size: clamp(23px, 3vw, 34px);
     color: #F87171;
+    letter-spacing: 2px;
+}
+
+#subtitle {
+    color: #b8b8c9;
+    margin-top: 6px;
+    font-size: 12px;
 }
 
 #box {
-    height: auto; 
-    width: 90%; 
-    max-width: 800px; 
+    width: 100%;
+    max-width: 850px;
+    background-color: #202033;
+    border: 1px solid #38384f;
+    border-radius: 18px;
+    padding: 18px 25px;
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
+    gap: 13px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
 }
 
 #user-vs-comp_pfp {
+    width: 100%;
     display: flex;
     justify-content: space-around;
     align-items: center;
-    width: 100%;
-    flex-wrap: wrap; 
-    padding: 10px;
+    text-align: center;
 }
 
 #user,
 #computer {
-    position: absolute;
-    top: 40px;
-}
-
-#user {
-    left: 50px;
-    color: limegreen;
-}
-
-#computer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    position: absolute;
-    top: 40px;
-    right: 35px;
-    color: #F472B6;
+    gap: 5px;
 }
 
+#user_heading {
+    color: #4ade80;
+    font-size: 17px;
+}
+
+#computer_heading {
+    color: #F472B6;
+    font-size: 17px;
+}
+
+#user_pic,
 #computer_pic {
-    position: static;
-    margin-top: 10px;
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: #303047;
+    padding: 4px;
 }
 
 #user_pic {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    border-radius: 50%;
-    border: 3px solid limegreen;
+    border: 3px solid #4ade80;
 }
 
 #computer_pic {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    border-radius: 50%;
     border: 3px solid #F472B6;
 }
 
+#vs {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FACC15;
+}
+
 .score {
-    position: relative;
-    font-size: 25px;
-    color: #F87171;
+    text-align: center;
+    background-color: #303047;
+    padding: 6px 20px;
+    border-radius: 10px;
+    min-width: 90px;
 }
 
-#user-score-count {
-    position: absolute;
-    left: 40px;
+.score h3 {
+    font-size: 11px;
+    color: #b8b8c9;
+    font-weight: normal;
 }
 
-#comp-score-count {
-    position: absolute;
-    right: 40px;
+.score-count {
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 3px;
+    color: white;
+}
+
+#choice {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 10px;
+    background-color: #29293e;
+    border-radius: 15px;
+    min-height: 125px;
+}
+
+.choice-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.choice-box p {
+    font-size: 10px;
+    color: #b8b8c9;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+#choice img {
+    width: 100px;
+    height: 75px;
+    object-fit: contain;
+    display: none;
+    border-radius: 10px;
+    animation: appear 0.3s ease;
+}
+
+#result-sign {
+    font-size: 32px;
+    font-weight: bold;
+    color: #FACC15;
+}
+
+#choose-text {
+    font-size: 17px;
+    color: #e2e2ef;
+    letter-spacing: 1px;
 }
 
 #options {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
     width: 100%;
 }
 
 #options button {
+    width: 150px;
+    background-color: #303047;
+    border: 2px solid #44445e;
+    border-radius: 13px;
+    padding: 8px;
+    cursor: pointer;
     display: flex;
     flex-direction: column;
     align-items: center;
-    background: none;
-    border: none;
-    cursor: pointer;
+    gap: 5px;
+    transition: 0.3s;
 }
-
 
 #options button img {
-    width: 180px;
-    height: 100px;
-    border-radius: 15px;
-    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-
-#options button p {
-    margin-top: 5px;
-    font-size: 25px;
-    font-weight: bold;
-}
-
-button:hover {
-    filter: brightness(90%);
-}
-
-#rock p {
-    color: rgb(225, 134, 134);
-}
-
-#paper p {
-    color: rgb(203, 142, 203);
-}
-
-#scissor p {
-    color: rgb(118, 170, 209);
-}
-
-#result {
-    width: 90%;
-    max-width: 750px;
-    height: auto;
-    text-align: center;
-    padding: 15px;
-}
-
-#result-text {
-    font-size: 65px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#choice {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    height: auto;
     width: 100%;
-    padding: 10px;
-}
-
-#choice img {
-    width: 170px;
-    height: 120px;
-    display: none;
+    height: 70px;
+    object-fit: contain;
     border-radius: 10px;
 }
 
-#result-sign {
-    font-size: 50px;
+#options button p {
+    font-size: 15px;
     font-weight: bold;
+}
+
+#options button span {
+    font-size: 11px;
+    color: #b8b8c9;
+}
+
+#rock p {
+    color: #F87171;
+}
+
+#paper p {
+    color: #C084FC;
+}
+
+#scissor p {
+    color: #60A5FA;
+}
+
+#options button:hover {
+    transform: translateY(-4px);
+    background-color: #3b3b55;
+    border-color: #FACC15;
+    box-shadow: 0 5px 15px rgba(250, 204, 21, 0.15);
+}
+
+#options button:active {
+    transform: scale(0.95);
+}
+
+#options button:focus-visible {
+    outline: 3px solid #FACC15;
+    outline-offset: 4px;
+}
+
+#result {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background-color: #29293e;
+    border-radius: 12px;
+}
+
+#result-text {
+    font-size: 21px;
+    color: #FACC15;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-height: 750px) and (min-width: 651px) {
+
+    body {
+        padding: 6px;
+    }
+
+    header {
+        margin-bottom: 6px;
+    }
+
+    #box {
+        gap: 9px;
+        padding: 12px 20px;
+    }
+
+    #user_pic,
+    #computer_pic {
+        width: 60px;
+        height: 60px;
+    }
+
+    #choice {
+        min-height: 100px;
+        padding: 5px;
+    }
+
+    #choice img {
+        width: 80px;
+        height: 60px;
+    }
+
+    #options button {
+        padding: 5px;
+    }
+
+    #options button img {
+        height: 55px;
+    }
+
+    #result {
+        padding: 7px;
+    }
+
+}
+
+/* Tablet */
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    #heading {
+        font-size: 27px;
+    }
+
+    #box {
+        padding: 18px;
+    }
+
+    #options button {
+        width: 130px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+
+    #heading {
+        font-size: 22px;
+    }
+
+    #subtitle {
+        font-size: 11px;
+    }
+
+    #box {
+        padding: 12px;
+        gap: 15px;
+    }
+
+    #user_pic,
+    #computer_pic {
+        width: 65px;
+        height: 65px;
+    }
+
+    #user_heading,
+    #computer_heading {
+        font-size: 14px;
+    }
+
+    .score {
+        min-width: 75px;
+        padding: 6px 10px;
+    }
+
+    .score-count {
+        font-size: 20px;
+    }
+
+    #vs {
+        font-size: 17px;
+    }
+
+    #choice {
+        gap: 8px;
+        padding: 8px 4px;
+    }
+
+    #choice img {
+        width: 75px;
+        height: 60px;
+    }
+
+    .choice-box p {
+        font-size: 8px;
+    }
+
+    #result-sign {
+        font-size: 25px;
+    }
+
+    #choose-text {
+        font-size: 15px;
+    }
+
+    #options {
+        gap: 8px;
+    }
+
+    #options button {
+        width: 95px;
+        padding: 7px 4px;
+    }
+
+    #options button img {
+        height: 55px;
+    }
+
+    #options button p {
+        font-size: 12px;
+    }
+
+    #options button span {
+        font-size: 9px;
+    }
+
+    #result-text {
+        font-size: 17px;
+    }
+
 }
