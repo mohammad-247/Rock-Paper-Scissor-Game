@@ -2,10 +2,6 @@
 
 A simple and interactive **Rock Paper Scissors** game built using HTML, CSS, and JavaScript. Play against the computer, test your luck, and keep track of your score!
 
-## 🌐 Live Demo
-
-[Play the Game](YOUR-GITHUB-PAGES-LINK)
-
 ## 📸 Features
 
 - Play Rock, Paper, Scissors against the computer.
@@ -57,18 +53,6 @@ Rock-Paper-Scissors/
 - Scissors beats Paper.
 - Paper beats Rock.
 - If both choices are the same, it's a tie.
-
-## 💻 Run Locally
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR-GITHUB-REPOSITORY-LINK
-   ```
-
-2. Open the project folder.
-3. Open `index.html` in your browser.
-4. Start playing!
 
 ## 🚀 Deployment
 
